@@ -1,4 +1,8 @@
 # **ENTORNOS DE VIRTUALIZACIÓN PARA PRUEBAS Y DESARROLLO** 
+![image](https://github.com/user-attachments/assets/d4bc4d4e-81e2-4916-8ef8-3d7f2a757366)
+![image](https://github.com/user-attachments/assets/59b2b83e-d35a-4169-82ef-024831461fbc)
+
+
 ## * **CONCEPTO**
 ### consiste en la instalación de una máquina virtual en el ordenador del desarrollador, haciendo que nos sirva de plataforma de ejecución, en lugar de correr el código directamente en la máquina host, Esta situación permite que todos los desarrolladores del equipo de trabajo compartan una misma virtualización como plataforma de ejecución del proyecto que están desarrollando en local
 ## * **VENTAJAS**
@@ -9,3 +13,5 @@
 ## 1. VAGRANT: Es un software que nos permite crear máquinas virtuales por medio de una declaración escrita en código. Por medio de un script podemos conseguir que se creen las máquinas virtuales en local, con unas especificaciones muy concretas. La gracia es que ese script se puede compartir entre todos los integrantes del equipo de desarrollo. Con ello conseguimos asegurarnos que todas las creaciones de máquinas sean idénticas en todos los desarrolladores.
 
 ## 2. DOCKER: Es un software que permite el despliegue de aplicaciones en contenedores, que son al fin y al cabo como máquinas virtuales. De un modo similar a Vagrant, se puede compartir la configuración de los contenedores donde se van a desplegar las aplicaciones, para que sean idénticas en todos los entornos de los desarrolladores, incluso en el servidor de producción.
+
+BIBLIOGRAFIAS:https://www.arsys.es/blog/entornos-desarrollo-virtualizacion
